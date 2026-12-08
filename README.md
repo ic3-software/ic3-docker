@@ -62,11 +62,6 @@ Alternatively, you can have locally the ZIP and run a simple HTTP server as foll
 Then the ICCUBE_URL would be: `http://192.168.1.47:8080/icCube-8.4.8.zip` assuming your IP is `192.168.1.47`.
 You might want to use `http://host.docker.internal:8080/icCube-8.4.8.zip` on **Windows**.
 
-Building the Docker based on Debian and Chrome headless:
-
-    # cd ~/src/ic3-docker/docker
-    # sudo ./scripts/build-debian.sh ICCUBE_URL 8.4.8
-
 Building the (multi-architecture) Docker based on Alpine and Chromium headless:
 
     # cd ~/src/ic3-docker/docker
